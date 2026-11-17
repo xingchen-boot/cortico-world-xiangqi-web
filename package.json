@@ -2,15 +2,45 @@
   "name": "cortico-world-xiangqi-web",
   "version": "0.1.0",
   "type": "module",
-  "description": "让大肥鱼在 chess.z3web.cn 上和电脑下中国象棋。",
+  "description": "在 chess.z3web.cn 上和电脑下中国象棋，棋步在网页里算，不把棋盘塞进上下文。",
+  "author": "xingchenzhuiming",
   "license": "MIT",
-  "files": ["src", "README.md", "LICENSE"],
+  "homepage": "https://github.com/xingchen-boot/cortico-world-xiangqi-web",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xingchen-boot/cortico-world-xiangqi-web.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xingchen-boot/cortico-world-xiangqi-web/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "describe.json"
+  ],
   "main": "./src/index.ts",
-  "keywords": ["cortico-world", "xiangqi"],
+  "keywords": [
+    "cortico-world",
+    "cortico",
+    "coopanion",
+    "xiangqi",
+    "chinese-chess"
+  ],
   "cortico": {
     "kind": "world",
     "api": 6,
-    "displayName": "中国象棋"
+    "displayName": "中国象棋",
+    "describe": "describe.json",
+    "tags": [
+      "game"
+    ]
   },
   "dependencies": {
     "puppeteer-core": "25.12.0"
